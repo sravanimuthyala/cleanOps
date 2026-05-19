@@ -1,0 +1,56 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms, transform 150ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em rgba(14,110,251,0.6));
+  transform: translateY(-1px);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em rgba(97,218,251,0.65));
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 1.5em;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Page containers override */
+.page {
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  #root { padding: 1.25rem 0.75rem; }
+}
